@@ -1,0 +1,57 @@
+Privacy Policy for Flöckchen
+
+Last updated: 03.01.2026
+
+This Privacy Policy explains how Flöckchen (“the Bot”) collects, uses, and protects user data.
+
+1. Data We Collect
+
+The Bot may collect and process the following data:
+
+Discord User IDs
+
+Discord Server IDs
+
+Message content only if required for bot functionality
+
+Command usage data
+
+The Bot does not collect personal information outside of Discord.
+
+2. How We Use Data
+
+Collected data is used solely to:
+
+Provide and maintain Bot functionality
+
+Respond to commands
+
+Improve performance and features
+
+3. Data Storage
+
+Data is stored securely
+
+Data is retained only as long as necessary for functionality
+
+4. Data Sharing
+
+We do not sell, share, or transfer user data to third parties.
+
+5. Data Deletion
+
+Users may request data deletion by contacting us at:
+📧 zickzackdash@gmail.com
+
+6. Third-Party Services
+
+The Bot operates within Discord and is subject to Discord’s Privacy Policy.
+
+7. Changes to this Policy
+
+This Privacy Policy may be updated at any time. Continued use of the Bot implies acceptance of changes.
+
+8. Contact
+
+For privacy-related questions, contact:
+📧 zickzackdash@gmail.com
